@@ -1762,16 +1762,16 @@
         },
         {
             "name": "mkocansey/bladewind",
-            "version": "v2.2.8",
+            "version": "v2.9.0",
             "source": {
                 "type": "git",
-                "url": "https://github.com/mkocansey/bladewind.git",
-                "reference": "75ce51be467457997ed7b319a415f8dcf9856624"
+                "url": "https://github.com/bladewindui/ui.git",
+                "reference": "b63f97cd345688122cec0d994dfcd14f36b16e96"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mkocansey/bladewind/zipball/75ce51be467457997ed7b319a415f8dcf9856624",
-                "reference": "75ce51be467457997ed7b319a415f8dcf9856624",
+                "url": "https://api.github.com/repos/bladewindui/ui/zipball/b63f97cd345688122cec0d994dfcd14f36b16e96",
+                "reference": "b63f97cd345688122cec0d994dfcd14f36b16e96",
                 "shasum": ""
             },
             "require": {
@@ -1809,9 +1809,10 @@
             ],
             "support": {
                 "issues": "https://github.com/mkocansey/bladewind/issues",
-                "source": "https://github.com/mkocansey/bladewind/tree/v2.2.8"
+                "source": "https://github.com/mkocansey/bladewind/tree/v2.9.0"
             },
-            "time": "2023-08-19T20:34:16+00:00"
+            "abandoned": "bladewindui/ui",
+            "time": "2025-01-15T05:40:31+00:00"
         },
         {
             "name": "monolog/monolog",
@@ -8522,5 +8523,5 @@
         "php": "^8.1"
     },
     "platform-dev": [],
-    "plugin-api-version": "2.3.0"
+    "plugin-api-version": "2.6.0"
 }
